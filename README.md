@@ -10,7 +10,7 @@ I am looking for an internship between May and July 2027.
 
 | Project | Summary | Key technologies | Team / role |
 |---|---|---|---|
-| [PPE Detection System](https://github.com/thanaphatratip-hub/ppe-safety-detection) | Real-time detection of helmets, safety vests and goggles on an NVIDIA Jetson Nano, with an on-screen status and an audible alarm | YOLO11, Roboflow, OpenCV, Jetson Nano | 6 members · project lead |
+| [PPE Detection System](https://github.com/thanaphatratip-hub/ppe-safety-detection) | Real-time detection of helmets, safety vests and goggles on an NVIDIA Jetson Nano, with an on-screen status and an audible alarm | YOLO11, Roboflow, OpenCV, Jetson Nano | 6 members · planning, dataset, training, deployment |
 | [TinyML Machine-Speed Classifier](https://github.com/thanaphatratip-hub/tinyml-machine-speed-classifier) | Classification of motor speed from vibration data, running on a microcontroller in about 1 ms | Arduino Nano 33 BLE, Edge Impulse, Fusion 360 | 2 members · shared build, mount design |
 | [SmartPharma Pill Counter](https://github.com/thanaphatratip-hub/smartpharma-pill-counter) | Counting and classification of pills from a webcam using classical computer vision | Python, OpenCV, Fusion 360 | 2 members · vision code, rig design |
 | [VerveCar Back Office](https://github.com/thanaphatratip-hub/vervecar-back-office) | Production back-office web application for a car importer: stock, sales, finance and documents | React, TypeScript, Supabase | 2 members · requirements and development |
